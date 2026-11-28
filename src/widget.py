@@ -10,3 +10,7 @@ def mask_account_card(card_or_account: str) -> str:
         return name + " " + get_mask_card_number(number)
 
 
+def get_date(date: str) -> str:
+    return f"{date[8:10]}.{date[5:7]}.{date[:4]}"
+
+
